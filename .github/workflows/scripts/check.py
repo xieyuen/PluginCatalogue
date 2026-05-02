@@ -116,7 +116,7 @@ if EVENT_TYPE == EventType.CLOSED and IS_MERGED == 'true':  # merged
     author, is_first_time = gh.check_contributor()
     if is_first_time:
         gh.pr_comment(MSG_MERGED.format(f'@{author}' if author else 'Contributor'))
-        sys.exit(0)
+    sys.exit(0)
 
 # ---- No limit on recheck ---- #
 if EVENT_TYPE == EventType.LABELED:
